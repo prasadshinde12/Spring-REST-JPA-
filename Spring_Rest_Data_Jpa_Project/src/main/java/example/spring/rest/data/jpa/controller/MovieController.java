@@ -55,6 +55,10 @@ public class MovieController {
     {
         return movieService.getMoviesByGenre(genre);
     }
+    @GetMapping("/with-year-before/{year}")
+    public Collection<Movie> getMoviesByYear(@PathVariable int year){
+        return movieService.getMoviesByYearBefore(year);
+    }
     @PostMapping
     public Movie create(@RequestBody Movie newMovie)
     {

@@ -44,4 +44,7 @@ Movie savedMovie = movieRepo.save(newMovie);
 
         return movieRepo.findByGenre(genre);
     }
+    public Collection<Movie> getMoviesByYearBefore(int year){
+        return movieRepo.findByYear(year);
+    }
 }
