@@ -11,4 +11,6 @@ import example.spring.rest.data.jpa.model.Movie;
 //@Repository
 public interface MovieRepository extends JpaRepository<Movie, Integer> {
 
+    Collection<Movie> findByGenre(String genre);
+
 }

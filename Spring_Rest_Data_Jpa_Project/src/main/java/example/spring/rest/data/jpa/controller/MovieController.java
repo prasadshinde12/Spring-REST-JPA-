@@ -50,6 +50,11 @@ public class MovieController {
         }
         return responseEntity;
     }
+    @GetMapping("/with-genre/{genre}")
+    public Collection<Movie> getMoviesByGenre(@PathVariable String genre)
+    {
+        return movieService.getMoviesByGenre(genre);
+    }
     @PostMapping
     public Movie create(@RequestBody Movie newMovie)
     {

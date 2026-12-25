@@ -39,4 +39,9 @@ Movie savedMovie = movieRepo.save(newMovie);
 
         movieRepo.deleteById(movieId);
     }
+
+    public Collection<Movie> getMoviesByGenre(String genre){
+
+        return movieRepo.findByGenre(genre);
+    }
 }
