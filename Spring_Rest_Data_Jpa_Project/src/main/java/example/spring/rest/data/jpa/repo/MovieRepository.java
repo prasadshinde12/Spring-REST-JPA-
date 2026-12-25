@@ -16,4 +16,8 @@ public interface MovieRepository extends JpaRepository<Movie, Integer> {
     Collection<Movie> findByGenre(String genre);
     @Query("from Movie m  where m.year < :yearOfRelease")
     Collection<Movie> findByYear(@Param("yearOfRelease")int year);
+
+    @Query("from Movie m  where m.year between :min and :max")
+    Collection<Movie> findByYearBetween(int min,int max);
+
 }

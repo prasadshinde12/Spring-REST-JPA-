@@ -47,4 +47,7 @@ Movie savedMovie = movieRepo.save(newMovie);
     public Collection<Movie> getMoviesByYearBefore(int year){
         return movieRepo.findByYear(year);
     }
+    public Collection<Movie> getMoviesByYearBetween(int min,int max) {
+        return movieRepo.findByYearBetween(min, max);
+    }
 }

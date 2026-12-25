@@ -59,6 +59,10 @@ public class MovieController {
     public Collection<Movie> getMoviesByYear(@PathVariable int year){
         return movieService.getMoviesByYearBefore(year);
     }
+    @GetMapping("/with-year-between/{min}/and/{max}")
+    public Collection<Movie> getMoviesByYearBetween(@PathVariable int min,@PathVariable int max) {
+        return movieService.getMoviesByYearBetween(min,max);
+    }
     @PostMapping
     public Movie create(@RequestBody Movie newMovie)
     {
